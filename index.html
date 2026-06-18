@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Solo Championship</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0d0d13;
+            color: #fff;
+            background-image: radial-gradient(circle at top right, #ff4e0025, transparent), radial-gradient(circle at bottom left, #00ff6610, transparent);
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px 30px;
+            background: linear-gradient(180deg, #161623 0%, transparent 100%);
+            border-bottom: 1px solid #252538;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #ff4e00;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px rgba(255, 78, 0, 0.4);
+            margin-bottom: 10px;
+        }
+        header p {
+            color: #ccc;
+            font-size: 1.1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .btn-channel {
+            display: block;
+            text-align: center;
+            background: #25d366;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s;
+        }
+        .btn-channel:hover {
+            transform: scale(1.02);
+        }
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .detail-card {
+            background: #161623;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #252538;
+        }
+        .detail-card h3 {
+            color: #ff4e00;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .detail-card p {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        .prizes-list div {
+            margin-bottom: 4px;
+            font-size: 1.05rem;
+        }
+        .info-section {
+            background: #161623;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #252538;
+            margin-bottom: 30px;
+        }
+        .info-section h2 {
+            color: #ff4e00;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #252538;
+            padding-bottom: 5px;
+        }
+        .info-section ul {
+            list-style: none;
+        }
+        .info-section ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .info-section ul li::before {
+            content: "➔";
+            position: absolute;
+            left: 0;
+            color: #ff4e00;
+        }
+        .form-section {
+            background: #161623;
+            padding: 35px 25px;
+            border-radius: 12px;
+            border: 1px solid #ff4e00;
+            box-shadow: 0 10px 30px rgba(255, 78, 0, 0.1);
+        }
+        .form-section h2 {
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #aaa;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            background: #0d0d13;
+            border: 1px solid #3a3a52;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1rem;
+        }
+        .form-group input:focus {
+            border-color: #ff4e00;
+            outline: none;
+        }
+        .btn-submit {
+            background: linear-gradient(90deg, #ff4e00, #e04300);
+            color: #fff;
+            border: none;
+            padding: 15px 20px;
+            font-size: 1.15rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 8px;
+            width: 100%;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(255, 78, 0, 0.4);
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #555;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Free Fire Solo Clash</h1>
+        <p>Akele Lado, Booyah Karo aur Prize Jeeto!</p>
+    </header>
+
+    <div class="container">
+        
+        <a href="https://whatsapp.com/channel/your-channel-link" target="_blank" class="btn-channel">
+            📢 Sabhi Updates Ke Liye Hamara WhatsApp Channel Join Kro! (Fast)
+        </a>
+
+        <div class="details-grid">
+            <div class="detail-card">
+                <h3>Entry Fee</h3>
+                <p style="color: #00ff66;">₹20 Only</p>
+                <span style="font-size: 0.8rem; color: #aaa;">(Per Player)</span>
+            </div>
+            <div class="detail-card">
+                <h3>Prize Pool</h3>
+                <div class="prizes-list">
+                    <div>🥇 1st Prize: <strong style="color: #ffd700;">₹180</strong></div>
+                    <div>🥈 2nd Prize: <strong style="color: #c0c0c0;">₹100</strong></div>
+                    <div>🥉 3rd Prize: <strong style="color: #cd7f32;">₹50</strong></div>
+                </div>
+            </div>
+            <div class="detail-card">
+                <h3>Match Timing</h3>
+                <p style="font-size: 1.1rem; color: #00ff66; margin-bottom: 5px;">📅 Date: 18 Jun</p>
+                <div style="font-size: 0.9rem; text-align: left; display: inline-block;">
+                    ⏱️ Room Ready: <strong>08:00 PM</strong> (Sham)<br>
+                    🚀 Match Start: <strong>08:15 PM</strong> (Sham)
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section" style="border: 1px solid #00ff66;">
+            <h2 style="color: #00ff66;">💰 Entry Fee Payment Method</h2>
+            <p>Kisi bhi UPI app se niche diye gaye ID par ₹20 transfer karein, fir registration form bharein.</p>
+            <div style="margin-top: 10px; background: #0d0d13; padding: 12px; border-radius: 8px; text-align: center;">
+                <p style="font-size: 1rem; color: #fff;"><strong>Our Official UPI ID:</strong></p>
+                <p style="font-size: 1.2rem; color: #00ff66; letter-spacing: 1px;">yourid@ybl</p>
+                <span style="font-size: 0.8rem; color: #aaa;">(Payment ke baad screenshot lena compulsory hai)</span>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>Match Rules & Info</h2>
+            <ul>
+                <li><strong>Mode & Map:</strong> Only SOLO Match (Map: Bermuda).</li>
+                <li><strong>Players Limit:</strong> Minimum 35 - 40 Players hona zaroori hai match start hone ke liye.</li>
+                <li><strong>Room Details:</strong> Room ID aur Password exact 08:00 PM ko hamare WhatsApp Channel par diya jayega, isliye upar diye link se channel zaroor join karein.</li>
+                <li><strong>Verification:</strong> Form submit karne ke baad WhatsApp par screenshot send karein tabhi slot confirm hoga.</li>
+            </ul>
+        </div>
+
+        <div class="form-section">
+            <h2>Solo Registration Form</h2>
+            <form id="soloTournamentForm">
+                <div class="form-group">
+                    <label for="playerName">Your Name</label>
+                    <input type="text" id="playerName" required placeholder="Enter your real name">
+                </div>
+                <div class="form-group">
+                    <label for="gameUid">Free Fire Game UID</label>
+                    <input type="text" id="gameUid" required placeholder="e.g. 123456789">
+                </div>
+                <div class="form-group">
+                    <label for="inGameName">In-Game Name (IGN)</label>
+                    <input type="text" id="inGameName" required placeholder="Exact game name copy-paste karein">
+                </div>
+                <div class="form-group">
+                    <label for="whatsapp">Your WhatsApp Number</label>
+                    <input type="tel" id="whatsapp" required placeholder="Enter active mobile number">
+                </div>
+                <button type="submit" class="btn-submit">Submit & Verify on WhatsApp</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Free Fire Solo Tournament Organizer. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('soloTournamentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Fixed WhatsApp number provided by user
+            const myWhatsAppNumber = "919209096713"; 
+            
+            // Values collect karna
+            const name = document.getElementById('playerName').value;
+            const uid = document.getElementById('gameUid').value;
+            const ign = document.getElementById('inGameName').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            
+            // Solo Professional WhatsApp Message Format
+            const message = `*🔥 NEW SOLO REGISTRATION 🔥*%0A%0A` +
+                            `*👤 Player Name:* ${encodeURIComponent(name)}%0A` +
+                            `*🎮 Game UID:* ${encodeURIComponent(uid)}%0A` +
+                            `*🎖️ In-Game Name:* ${encodeURIComponent(ign)}%0A` +
+                            `*📱 WhatsApp:* ${encodeURIComponent(whatsapp)}%0A%0A` +
+                            `_*NOTE:* Please send your Payment Screenshot (₹20 Only) here along with this message to confirm your solo slot!_`;
+            
+            const whatsappUrl = `<a href="https://whatsapp.com/channel/your-channel-link" target="_blank" class="btn-channel">
+    📢 Sabhi Updates Ke Liye Hamara WhatsApp Channel Join Kro! (Fast)
+</a>{myWhatsAppNumber}?text=${message}`;
+            
+            // Redirect to WhatsApp
+            window.open(whatsappUrl, '_blank');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
